@@ -1,14 +1,15 @@
 <div align="center">
 
-# Hi, I'm Amit Ranjan 👋
+![Amit Ranjan — AI Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:153E30,50:24553D,100:83B65D&height=220&section=header&text=Amit%20Ranjan&fontSize=52&fontColor=FFFFFF&animation=fadeIn&desc=AI%20Engineer%20%7C%20LLMs%20%7C%20Agentic%20AI%20%7C%20RAG&descSize=17&descAlignY=72)
 
-### AI Engineer · LLMs · Agentic AI · RAG · Speech Intelligence
+### Building useful AI systems, from models to applications.
 
-Building useful AI systems in Bengaluru, India.
+**AI Engineer at [Nuvo AI](https://www.linkedin.com/company/nuvoai/)**  
+📍 Bengaluru, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-24553D?style=for-the-badge)](https://tiwamit4.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-24553D?style=for-the-badge)](https://tiwamit4.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tiwamit4/)
-[![Email](https://img.shields.io/badge/Email-Contact-555555?style=for-the-badge)](mailto:tiwamit4@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge)](mailto:tiwamit4@gmail.com)
 
 </div>
 
@@ -16,56 +17,91 @@ Building useful AI systems in Bengaluru, India.
 
 ## 👨‍💻 About Me
 
-I'm an AI Engineer working across language models, retrieval systems,
-and speech intelligence.
+I'm an **AI Engineer at Nuvo AI**, working across language models,
+retrieval systems, and speech intelligence.
 
-- 🤖 Building LLM applications and agent workflows.
-- 🔎 Developing document retrieval and RAG pipelines.
-- 🧠 Fine-tuning language models with PyTorch and PEFT/LoRA.
-- 🎙️ Working on speech recognition and speaker diarization.
-- ⚙️ Connecting models to applications through APIs and asynchronous pipelines.
-- 🎓 MCA graduate from National Institute of Technology, Raipur.
+I enjoy connecting model capabilities with the engineering
+that makes them useful in real applications.
+
+- 🤖 Building **LLM applications and agentic workflows**.
+- 🔎 Developing **RAG pipelines, semantic search, and document retrieval**.
+- 🧠 Fine-tuning language models with **PyTorch and PEFT/LoRA**.
+- 🎙️ Working on **speech recognition and speaker diarization**.
+- ⚙️ Building **APIs and distributed asynchronous pipelines**.
+- 🎓 MCA graduate from **National Institute of Technology, Raipur**.
 
 ---
 
-## 🛠️ Technologies
+## 💼 Experience
 
-### Languages & Data
+### AI Engineer · [Nuvo AI](https://www.linkedin.com/company/nuvoai/)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+📍 Bengaluru, India · December 2024–Present
 
-### Machine Learning & LLMs
+#### 🏥 Healthcare AI — HealthJini
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![PEFT / LoRA](https://img.shields.io/badge/PEFT_/_LoRA-24553D?style=flat-square)
+- Built FastAPI services for clinical copilots, document ingestion,
+  retrieval, summaries, and speech workflows.
+- Developed a LangGraph Doctor Copilot with EHR/PubMed retrieval,
+  reranking, context compression, and streaming responses.
+- Built Qdrant-backed ingestion and retrieval pipelines.
+- Implemented asynchronous workflows using RabbitMQ and Redis.
 
-### Agents, Retrieval & Speech
+#### 🎙️ Meeting Intelligence — Voxify AI
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-24553D?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-527A45?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-3B5998?style=flat-square)
-![Whisper](https://img.shields.io/badge/Whisper-555555?style=flat-square)
-![NVIDIA NeMo](https://img.shields.io/badge/NVIDIA_NeMo-76B900?style=flat-square&logo=nvidia&logoColor=white)
+- Built pipelines for audio transcription, speaker diarization,
+  and structured meeting summaries.
+- Combined Faster-Whisper, NVIDIA NeMo, and LLM summarization.
+- Optimized audio processing with CUDA/FP16 and parallel workflows.
+- Worked with Docker, Prometheus, Sentry, and Weights & Biases.
 
-### Backend & Infrastructure
+---
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+## 🛠️ Technology Stack
+
+### 🐍 Languages & Data
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### 🧠 Machine Learning & LLMs
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT-7C3AED?style=for-the-badge)
+![LoRA](https://img.shields.io/badge/LoRA-24553D?style=for-the-badge)
+
+### 🤖 Agents & Retrieval
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-24553D?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-527A45?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-3B5998?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-E97627?style=for-the-badge)
+
+### 🎙️ Speech Intelligence
+
+![Whisper](https://img.shields.io/badge/Whisper-555555?style=for-the-badge)
+![Faster-Whisper](https://img.shields.io/badge/Faster--Whisper-00897B?style=for-the-badge)
+![NVIDIA NeMo](https://img.shields.io/badge/NVIDIA_NeMo-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Speaker Diarization](https://img.shields.io/badge/Speaker_Diarization-7C3AED?style=for-the-badge)
+
+### ⚙️ Backend & Infrastructure
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
 
 ---
 
@@ -74,19 +110,20 @@ and speech intelligence.
 ### 🧠 Medical LLM Fine-Tuning
 
 Adapted **Llama 3.1 8B** to medical question-answering using
-parameter-efficient LoRA adapters.
+parameter-efficient **LoRA adapters**.
 
-- Configurable training pipeline with gradient accumulation and checkpoints.
+- Configurable training with gradient accumulation and checkpoint saving.
 - Evaluation on **7,321 iCliniq examples**.
-- Reported average **BERTScore F1: 0.809**, measuring semantic similarity.
+- Reported average **BERTScore F1 of 0.809**, measuring semantic similarity.
 
 **Stack:** PyTorch · Hugging Face · PEFT · LoRA · Docker
 
-[Explore repository →](https://github.com/tiwamit4/Llama_fine_tuning)
+[![Source Code](https://img.shields.io/badge/GitHub-Explore_Project-24553D?style=flat-square&logo=github)](https://github.com/tiwamit4/Llama_fine_tuning)
 
 ### 💬 StreamMind
 
-A conversational AI application with streaming responses and persistent chat history.
+A conversational AI application with streaming responses
+and persistent chat history.
 
 - Document Q&A and web search with citations.
 - Voice transcription and configurable model selection.
@@ -94,7 +131,7 @@ A conversational AI application with streaming responses and persistent chat his
 
 **Stack:** FastAPI · React · Streamlit · SQLite · Groq
 
-[Explore repository →](https://github.com/tiwamit4/StreamMind)
+[![Source Code](https://img.shields.io/badge/GitHub-Explore_Project-0A66C2?style=flat-square&logo=github)](https://github.com/tiwamit4/StreamMind)
 
 ### 🎯 Interview Coach
 
@@ -106,12 +143,12 @@ Personalized interview preparation using résumés and job descriptions.
 
 **Stack:** FastAPI · React · Groq · Whisper · SQLite
 
-[Explore repository →](https://github.com/tiwamit4/interview-coach)
+[![Source Code](https://img.shields.io/badge/GitHub-Explore_Project-7C3AED?style=flat-square&logo=github)](https://github.com/tiwamit4/interview-coach)
 
 ### ✍️ Multi-Agent Blog Writer
 
-A LangGraph application coordinating agents to research, plan,
-write, and illustrate technical articles.
+A LangGraph application coordinating agents to research,
+plan, write, and illustrate technical articles.
 
 - Research grounding with Tavily.
 - Human review checkpoints for evidence, outlines, and sections.
@@ -119,7 +156,20 @@ write, and illustrate technical articles.
 
 **Stack:** Python · LangGraph · Streamlit · Groq · Tavily
 
-[Explore repository →](https://github.com/tiwamit4/multi-agent-blog-writing)
+[![Source Code](https://img.shields.io/badge/GitHub-Explore_Project-E97627?style=flat-square&logo=github)](https://github.com/tiwamit4/multi-agent-blog-writing)
+
+### 🔎 LangGraph RAG Chatbot
+
+Stateful conversations with tool calling, persistent memory,
+and document-aware retrieval.
+
+- PDF retrieval using Hugging Face embeddings and FAISS.
+- SQLite checkpoints for saving and resuming conversations.
+- Tool-enabled workflows and MCP integration examples.
+
+**Stack:** LangGraph · LangChain · FAISS · Hugging Face · SQLite
+
+[![Source Code](https://img.shields.io/badge/GitHub-Explore_Project-00897B?style=flat-square&logo=github)](https://github.com/tiwamit4/chatbot-in-langgraph)
 
 ### 🔤 Tokenizer Implementations
 
@@ -131,23 +181,7 @@ Code and notebooks exploring how subword tokenizers work.
 
 **Stack:** Python · Jupyter · SentencePiece
 
-[Explore repository →](https://github.com/tiwamit4/tokenizer_implementations)
-
----
-
-## 💼 Professional Focus
-
-### Healthcare AI
-Clinical copilots, document ingestion, retrieval,
-structured generation, and streaming AI services.
-
-### Speech Intelligence
-Transcription, speaker diarization, meeting summaries,
-and distributed audio processing.
-
-### AI Application Engineering
-Stateful conversations, tool calling, vector search,
-API development, and asynchronous workflows.
+[![Source Code](https://img.shields.io/badge/GitHub-Explore_Project-4169E1?style=flat-square&logo=github)](https://github.com/tiwamit4/tokenizer_implementations)
 
 ---
 
@@ -161,10 +195,17 @@ National Institute of Technology, Raipur
 
 <div align="center">
 
-### Let's connect
+## 🤝 Let's Connect
 
-[Portfolio](https://tiwamit4.github.io/) ·
-[LinkedIn](https://www.linkedin.com/in/tiwamit4/) ·
-[Email](mailto:tiwamit4@gmail.com)
+Interested in AI engineering, language models, retrieval,
+or speech intelligence? Let's talk.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-24553D?style=for-the-badge)](https://tiwamit4.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tiwamit4/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:tiwamit4@gmail.com)
+
+**Curiosity in. Useful systems out.**
 
 </div>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:153E30,50:24553D,100:83B65D&height=100&section=footer)
